@@ -1,5 +1,5 @@
-homepage: "https://cookiepal.io/"
-documentation: "https://cookiepal.io/help-guide/installation/integrate-cookiepal-with-google-tag-manager"
+homepage: "https://cookiepal.io/?utm_source=directory&utm_medium=referral&utm_campaign=gtm-template-gallery&utm_id=gtm-template-gallery"
+documentation: "https://cookiepal.io/help-guide/installation/integrate-cookiepal-with-google-tag-manager/?utm_source=directory&utm_medium=referral&utm_campaign=gtm-template-gallery&utm_id=gtm-template-gallery"
 versions:
   - sha: bc7c7b1f1998ca773caa8a62922a2a87fc4248db
     changeNotes: Add region-specific default consent settings
