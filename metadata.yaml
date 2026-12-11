@@ -1,6 +1,8 @@
 homepage: "https://cookiepal.io/?utm_source=directory&utm_medium=referral&utm_campaign=gtm-template-gallery&utm_id=gtm-template-gallery"
 documentation: "https://cookiepal.io/help-guide/installation/integrate-cookiepal-with-google-tag-manager/?utm_source=directory&utm_medium=referral&utm_campaign=gtm-template-gallery&utm_id=gtm-template-gallery"
 versions:
+  - sha: 132386098ebc981d0854bf40496387a14480d1cc
+    changeNotes: Fix template thumbnail rendering
   - sha: 07c4a63445f423fd85d891cbfa1373b776d09300
     changeNotes: Update template thumbnail
   - sha: bc7c7b1f1998ca773caa8a62922a2a87fc4248db
